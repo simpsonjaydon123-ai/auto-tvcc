@@ -1,0 +1,41 @@
+{
+  "manifest_version": 3,
+  "name": "TVCC Quiz Assistant (Experimental)",
+  "version": "3.3.0",
+  "description": "Experimental ChatGPT/Canvas quiz assistant with JSON responses, tab switching and manual final submission.",
+  "permissions": [
+    "scripting",
+    "storage",
+    "tabs"
+  ],
+  "host_permissions": [
+    "https://ecourses.tvcc.edu/*",
+    "https://chatgpt.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://ecourses.tvcc.edu/courses/*/quizzes/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "style.css"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://chatgpt.com/*"
+      ],
+      "js": [
+        "chatgpt.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

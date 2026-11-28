@@ -1,0 +1,21 @@
+#tvcc-study-helper-root {position:fixed;right:16px;bottom:16px;width:min(365px,calc(100vw - 32px));z-index:2147483646;background:#fff;color:#17212f;border:1px solid #bcc5d1;border-radius:12px;box-shadow:0 7px 35px #0003;font:14px/1.4 Arial,sans-serif;overflow:hidden}
+#tvcc-study-helper-root * {box-sizing:border-box}
+#tvcc-study-helper-root .tvcc-header {display:flex;justify-content:space-between;align-items:center;padding:12px 14px;background:#243b55;color:#fff}
+#tvcc-study-helper-root .tvcc-header button {padding:0 9px;background:transparent;color:#fff;border:1px solid #ffffff80;border-radius:5px;font-size:20px;cursor:pointer}
+#tvcc-study-helper-root .tvcc-body {padding:12px 14px}
+#tvcc-study-helper-root.tvcc-collapsed .tvcc-body {display:none}
+#tvcc-study-helper-root #tvcc-status {margin:0 0 10px;color:#335675}
+#tvcc-study-helper-root .tvcc-controls {display:flex;gap:8px;margin:0 0 10px}
+#tvcc-study-helper-root .tvcc-body button {border:0;border-radius:6px;padding:9px 12px;background:#2165a2;color:white;cursor:pointer}
+#tvcc-study-helper-root .tvcc-preview {white-space:pre-wrap;max-height:210px;overflow:auto;background:#f4f6f9;border:1px solid #dfe5ed;border-radius:5px;padding:9px;margin:9px 0}
+#tvcc-study-helper-root .tvcc-label {display:block;margin:10px 0 5px}
+#tvcc-study-helper-root select {width:100%;padding:9px;min-width:0;margin-bottom:9px}
+#tvcc-study-helper-root .tvcc-note {font-size:12px;color:#5b6676;margin:12px 0 0}
+
+/* Extra controls: keep the original working automation untouched. */
+#tvcc-study-helper-root #tvcc-open-gpt[hidden] {display:none!important}
+#tvcc-study-helper-root .tvcc-main-controls {flex-wrap:wrap}
+#tvcc-study-helper-root .tvcc-main-controls button {flex:1;min-width:76px;font-weight:600}
+#tvcc-study-helper-root #tvcc-start {background:#188259}
+#tvcc-study-helper-root #tvcc-stop {background:#ac3441}
+#tvcc-study-helper-root #tvcc-open-gpt {flex-basis:100%;background:#2e455e}
